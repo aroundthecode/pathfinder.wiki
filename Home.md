@@ -7,7 +7,7 @@
 
 **Version** : 0.1.0-SNAPSHOT (Yes, still work in progress!)
 
-**License** : see [Licensing] Page
+**License** : see [Licensing](Licensing) Page
 
 
 ## Intro
