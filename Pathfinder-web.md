@@ -27,7 +27,7 @@ Simply open pathfinder.html with your favorite browser.
 
 This is a very quick description of different UI sections, please refer to [User Guide](../docs) for more detail on how to use them.
 
-![Pathfinder UI](../docs/images/pathfinder-ui-sections.png)
+![Pathfinder UI](https://github.com/aroundthecode/pathfinder/raw/develop/docs/images/pathfinder-ui-sections.png)
 
 1) **Filtering**: this section will allow you to filter graph content to match you desired view
  
